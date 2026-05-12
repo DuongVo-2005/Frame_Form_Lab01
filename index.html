@@ -47,7 +47,7 @@
                     </li>
                     <li class="devider">&nbsp;</li>
                     <li>
-                        <a href="index.html" target="_self"><img src="images/layout/user_add.png" /> ĐĂNG NHẬP</a>
+                        <a href="index.html"><img src="images/layout/user_add.png" /> ĐĂNG NHẬP</a>
                     </li>
                 </ul>
             </div>
@@ -87,31 +87,87 @@
             </div>
 
             <!-- CONTENT hiển thị ở giữa  -->
-<div id="content">
-    <div class="center_title">43 Bí mật bán hàng online tuyệt đỉnh</div>
-    <div class="big_box" style="align-content: center;">
-        <div class="big_box_top"></div>
-        <div class="big_box_mid">
-            <img src="images/Sach_4.png" width="250" alt="S6 Edge" align="left" />
+            <div id="content">
+               <div id="container" style="border-radius:12px; width:500px; height:auto; margin-top: 10px; background-color: hsl(0, 0%, 90%); ">
 
-            Trạng thái: <span class="spec_value">Còn hàng</span><br />
-            Thời gian bảo hành: <span class="spec_value">12 tháng</span><br />
-            Cuốn sách 43 Bí Mật Bán Hàng Online Tuyệt Đỉnh mang đến cho bạn:</b>
-
-                <ul>
-                    <li>Khách hàng thường làm gì trên mạng, xu hướng mua hàng của họ là gì?</li>
-                    <li>Tìm kiếm nguồn hàng ở đâu?</li>
-                    <li>Các công cụ hỗ trợ bán hàng online tối ưu</li>
-                    <li>20 cách tìm kiếm khách hàng tiềm năng</li>
-                </ul>
-            Khuyến mãi: <span class="spec_value">Không có</span><br />
-            Giá:
-            <span>184,000</span>
-        </div>
-        <div class="big_box_bot"></div>
+        <form name="frmdangkithanhvien" action="xl_lab03_bai3.php" method="post" enctype="multipart/form-data">
+            <table style="border-spacing: 0 10px; padding-left: 20px;" border="0" width="100%">
+            <tr>
+            <td colspan="2" align="center"><em>THÊM SẢN PHẨM MỚI</em></td></tr>
+            
+            
+            <tr><td>Mã Sản Phẩm</td>
+           	<td><input type="text" name="nmProID" size="40"/></td>
+            </tr>
+            <tr><td>Tên Sản Phẩm</td>
+           	<td><input type="text" name="nmProName" size="40"/></td>
+            </tr>
+            <tr><td>Hình Ảnh</td>
+                <td>
+                    <input type="file" name="nmProImg">
+                </td>
+            </tr> 	
+            <tr><td>Hãng sản xuất</td>
+                <td><select name="nmMan">
+                  <option value="">Thiên Long</option>
+                    </select>
+             </td>
+             </tr>
+            <tr><td>Kích thước </td>
+           	<td>
+                W:<input type="text" name="nmWidth"/>
+                H:<input type="text" name="nmHeight"></td>
+            </td>
+            </tr>
+            <tr><td>Số trang</td>
+           	<td><input type="text" name="nmCount"  /> trang</td>
+            </tr>
+            <tr>
+                <td>Tác giả</td>
+                <td>
+                        <input type="text" name="nmTacGia">
+                </td>
+            </tr>
+            <tr><td>Giá</td>
+              <td>
+                <input type="text" name="nmPrice" size="50" />
+                Màu:<input type="color" name="nmColor" size="50" /></td>
+            </tr>
+            <tr><td>Xuất Xứ</td>	
+              <td><input type="text" name="nmLive" ></td>
+            </tr>
+            <tr>
+                <td>Thể loại</td>
+                <td>
+                    <table>
+                        <tr>
+                            <input type="checkbox" name="nmFunctions[]" value="vanhoc"> Văn Học
+                            <input type="checkbox" name="nmFunctions[]" value="kinhte"> Kinh Tế
+                        </tr>
+                        <tr>
+                            <input type="checkbox" name="nmFunctions[]" value="tamly"> Tâm lý<br>
+                            <input type="checkbox" name="nmFunctions[]" value="thieunhi"> Thiếu Nhi
+                        </tr>
+                        <tr>
+                            <input type="checkbox" name="nmFunctions[]" value="giaokhoa"> Giáo Khoa
+                            <input type="checkbox" name="nmFunctions[]" value="ngoaingu"> Ngoại Ngữ
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+            <tr><td>Mô tả chi tiết</td>
+                <td><textarea name="mota" rows="5" cols="40"></textarea></td>
+            </tr>
+            <tr>
+              <td colspan="2" align="center"><br/><input type="submit" name="nmProDet" value="Thêm" />
+                <input type="reset" name="nmReset" value="Xóa" />
+            </td>
+            </tr>
+           </table> 
+            </form>
     </div>
-</div>
-
+            </div>
 
             <!-- MENU bên phải  -->
             <div id="right">
